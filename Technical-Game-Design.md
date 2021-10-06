@@ -3,7 +3,7 @@
 ##Content version history
 | Time  | Ver | Author | Changes |
 | ------------- | ------------- | ------------- | ------------- |
-| 03-10-2021 | 0.1 | Deygo | Push V
+| 03-10-2021 | 0.1 | Deygo | Push |
 | | | | |
 
 Table of Content
@@ -128,11 +128,14 @@ Diagram aktivitas untuk menggambarkan alur  permainan dalam game incremental Tap
 
           6 Reusable Codes
 Dokumentasikan seluruh reusable code dalam project bila ada.
+
              6.1Modul A
                   6.1.1 Description
 Modul ini digunakan untuk mengimplementasikan dsb
 Modul ini terdiri dari class bernama
+
                   6.1.2 How to Use
+Install game incremental di android lalu mainkan dengan cara di TapTap pada coin dan data secara otomatis tersimpan di cloud jika ada koneksi internet dan otomatis tersimpan pula di local data sehingga dapat dilanjutkan kembali.
 
          7 Other Notes
 Notes lain yang perlu dicatat dalam project yang ada.
