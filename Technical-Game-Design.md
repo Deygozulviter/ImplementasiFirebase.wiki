@@ -1,45 +1,73 @@
-## Technical Game Design
+****Technical Game Design
 
-##Content version history
+****Content version history
 | Time  | Ver | Author | Changes |
 | ------------- | ------------- | ------------- | ------------- |
 | 03-10-2021 | 0.1 | Deygo | Push |
 | | | | |
 
-Table of Content
+****Table of Content
+
 Content version history
+
 Table of Content
+
 1 Introduction
-      1.1Purpose & Objective
-      1.2 Project Scope
+
+1.1Purpose & Objective
+
+1.2 Project Scope
+
 2 Technical Overview
+
       2.1 Target System Requirement
+
       2.2 Tool Used
+
       2.3 Engines and Middleware
+
       2.4 File Format
+
       2.5 Technical code
+
 3 Technical Feature
+
       3.1 Feature
+
                3.1.1 Solution 1
+
                3.1.2 Solution 2
+
                3.1.3 Selected Implementation
+
 4 Technical Design
+
        4.1Class Diagram
+
        4.2Activity Diagram
+
 5 Administrative Data
+
        5.1Server
+
        5.2Database
+
        5.3Other
+
 6 Reusable Codes
+
        6.1Modul A
+
                6.1.1 Description
+
                6.1.2 How to Use
+
 7 Other Notes
 
 
 
 
-##1 Introduction
+****1 Introduction
 Game incremental Game adalah sebuah game TapTap dimana player diharuskan untuk mengklik/Tap koin untuk mendapatkan score.
 
         1.1Purpose & Objective
@@ -48,12 +76,16 @@ Target ytama dalam game ini untuk mendapatkan score sebanyak mungkin dan dapat m
 
         1.2 Project Scope
 Pada game ini akan di implementasikan fitur sebagai berikut :
+
 • TapTap layar
+
 • Automatic Source Coin
+
 • Koin
+
 • Achievement
 
-2 Technical Overview
+****2 Technical Overview
          2.1 Target System Requirement
 Platform/OS : Android 9.0 API Level 28 dengan minimum target Android 4.1 API Level 16
 RAM : 512
@@ -78,7 +110,7 @@ Game ini dibuat menggunakan unity
 | ------------- | ------------- |
 | Programming Language  | C#  |
 
-        3 Technical Feature
+        ****3 Technical Feature
             3.1 Feature
 Adanya koleksi score dengan mengklik pada koin tentunya akan membuang banyak waktu jika hanya terpaut pada TapTap Coin pada pemain. Maka dari itu dibutuhkan fitur yang dapat mempermudah dalam mendapatkan score, sehingga memberikan pengalaman kenaikan score setiap feature baru dibuka.
 
@@ -91,7 +123,7 @@ Dalam game diberikan pula resource upgrade yang dapat memberikan peningkatan sco
             3.1.3 Selected Implementation
 Dalam solusi kedua memberikan pengalaman lebih baik dalam meningkatkan score player, dengan begitu player dapat merasakan Fun dalam bermain dan tidak jenuh jika hanya dengan menTap coin pada layar.
 
-            4 Technical Design
+            ****4 Technical Design
 
                    4.1Class Diagram
 Diagram class untuk menggambarkan fitur yang ada dalam game.
@@ -99,7 +131,7 @@ Diagram class untuk menggambarkan fitur yang ada dalam game.
                    4.2Activity Diagram
 Diagram aktivitas untuk menggambarkan alur  permainan dalam game incremental Tap
 
-            5 Administrative Data
+            ****5 Administrative Data
                    5.1Server
 | Item | Value | Note |
 | ------------- | ------------- | ------------- |
@@ -126,7 +158,7 @@ Diagram aktivitas untuk menggambarkan alur  permainan dalam game incremental Tap
 | Username | | |
 | Password | | |
 
-          6 Reusable Codes
+          ****6 Reusable Codes
 Dokumentasikan seluruh reusable code dalam project bila ada.
 
              6.1Modul A
@@ -137,5 +169,5 @@ Modul ini terdiri dari class bernama
                   6.1.2 How to Use
 Install game incremental di android lalu mainkan dengan cara di TapTap pada coin dan data secara otomatis tersimpan di cloud jika ada koneksi internet dan otomatis tersimpan pula di local data sehingga dapat dilanjutkan kembali.
 
-         7 Other Notes
+         ****7 Other Notes
 Notes lain yang perlu dicatat dalam project yang ada.
