@@ -1,10 +1,48 @@
 ## Technical Game Design
 
+##Content version history
+| Time  | Ver | Author | Changes |
+| ------------- | ------------- | ------------- | ------------- |
+| 03-10-2021 | 0.1 | Deygo | Push V
+| ------------- | ------------- | ------------- | ------------- |
+
+Table of Content
+Content version history
+Table of Content
+1 Introduction
+      1.1Purpose & Objective
+      1.2 Project Scope
+2 Technical Overview
+      2.1 Target System Requirement
+      2.2 Tool Used
+      2.3 Engines and Middleware
+      2.4 File Format
+      2.5 Technical code
+3 Technical Feature
+      3.1 Feature
+               3.1.1 Solution 1
+               3.1.2 Solution 2
+               3.1.3 Selected Implementation
+4 Technical Design
+       4.1Class Diagram
+       4.2Activity Diagram
+5 Administrative Data
+       5.1Server
+       5.2Database
+       5.3Other
+6 Reusable Codes
+       6.1Modul A
+               6.1.1 Description
+               6.1.2 How to Use
+7 Other Notes
+
+
+
 
 ##1 Introduction
 Game incremental Game adalah sebuah game TapTap dimana player diharuskan untuk mengklik/Tap koin untuk mendapatkan score.
 
-        1.1 Purpose & Objective
+        1.1Purpose & Objective
 Incremental game ditargetkan untuk pemain terutama pemain yang sedang jenuh dan ingin memainkan game simple di sela-sela aktifitas para pemain.
 Target ytama dalam game ini untuk mendapatkan score sebanyak mungkin dan dapat membuka ke-4 level yang tersedia. Pemain hanya perlu TapTap koin dilayar untuk mendapat score
 
@@ -15,7 +53,7 @@ Pada game ini akan di implementasikan fitur sebagai berikut :
 • Koin
 • Achievement
 
-
+2 Technical Overview
          2.1 Target System Requirement
 Platform/OS : Android 9.0 API Level 28 dengan minimum target Android 4.1 API Level 16
 RAM : 512
@@ -41,28 +79,25 @@ Game ini dibuat menggunakan unity
 | Programming Language  | C#  |
 
         3 Technical Feature
-            3.1 Fitur A
-Penjelasan fitur dan problem yang dihadapi, dan solusinya
-Pada game, koin akan selalu dihasilkan dengan cara tap pada game namun itu akan membuang
-waktu yang cukup lama untuk mengumpulkan koin sebanyak mungkin.
+            3.1 Feature
+Adanya koleksi score dengan mengklik pada koin tentunya akan membuang banyak waktu jika hanya terpaut pada TapTap Coin pada pemain. Maka dari itu dibutuhkan fitur yang dapat mempermudah dalam mendapatkan score, sehingga memberikan pengalaman kenaikan score setiap feature baru dibuka.
 
             3.1.1 Solution 1
-Pada game diberikan fitur autocollect system, dengan fitur itu meski pemain tidak tap area bermain
-tetap bisa mendapatkan pemasukan koin meski dengan jumlah yang ditentukan oleh system autocollect
-tsb.
+Dalam game ditambahkan fitur autocollect system, dengan fitur tersebut pemain tetap mendapatkan score walaupun tidak sedang menTap koin tersebut. Dan itu akan memepermudah player dalam meningkatkan scorenya.
+
             3.1.2 Solution 2
-Pada game diberikan fitur upgrade item, dengan ini pemain mampu meningkatkan system autocollect
-bahkan bisa mendapatkan pendapatan koin dalam sekali klik dengan jumlah banyak berdasarkan level
-peningkatan item yang sudah dibeli sebelumnya.
+Dalam game diberikan pula resource upgrade yang dapat memberikan peningkatan score secara signifikan guna memberikan challange kepada player untuk dapat membuka semua resource yang ada.
+
             3.1.3 Selected Implementation
-Solusi kedua tampak lebih memiliki sisi FUN terdahadap pemain yang mana bisa meningkatkan
-kemampuan tap dalam mengumpulkan koin dengan berinteraksi langsung kepada game.
+Dalam solusi kedua memberikan pengalaman lebih baik dalam meningkatkan score player, dengan begitu player dapat merasakan Fun dalam bermain dan tidak jenuh jika hanya dengan menTap coin pada layar.
 
             4 Technical Design
 
                    4.1Class Diagram
+Diagram class untuk menggambarkan fitur yang ada dalam game.
 
                    4.2Activity Diagram
+Diagram aktivitas untuk menggambarkan alur  permainan dalam game incremental Tap
 
             5 Administrative Data
                    5.1Server
