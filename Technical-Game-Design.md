@@ -82,32 +82,6 @@ Diagram aktivitas untuk menggambarkan alur  permainan dalam game incremental Tap
 
 **5 Administrative Data**
 
-                   5.1Server
-| Item | Value | Note |
-| ------------- | ------------- | ------------- |
-| Host IP | | |
-| Domain name | | |
-|Username | | |
-|Password | | |
-
-                  5.2Database
-| Item | Value | Note |
-| ------------- | ------------- | ------------- |
-| Host IP | | |
-| Domain name | | |
-| Server username | | |
-| Server password | | |
-| DB username | | |
-| DB password | | |
-
-                 5.3Other
-| Item | Value | Note |
-| ------------- | ------------- | ------------- |
-| Google store account | | |
-| Apple developer id | | |
-| Username | | |
-| Password | | |
-
 **6 Reusable Codes**
 
 Dokumentasikan seluruh reusable code dalam project bila ada.
