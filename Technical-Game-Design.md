@@ -8,66 +8,6 @@
 
 **Table of Content**
 
-Content version history
-
-Table of Content
-
-**1 Introduction**
-
-      1.1Purpose & Objective
-
-      1.2 Project Scope
-
-**2 Technical Overview**
-
-      2.1 Target System Requirement
-
-      2.2 Tool Used
-
-      2.3 Engines and Middleware
-
-      2.4 File Format
-
-      2.5 Technical code
-
-
-**3 Technical Feature**
-
-      3.1 Feature
-
-               3.1.1 Solution 1
-
-               3.1.2 Solution 2
-
-               3.1.3 Selected Implementation
-
-**4 Technical Design**
-
-       4.1Class Diagram
-
-       4.2Activity Diagram
-
-**5 Administrative Data**
-
-       5.1Server
-
-       5.2Database
-
-       5.3Other
-
-**6 Reusable Codes**
-
-       6.1Modul A
-
-               6.1.1 Description
-
-               6.1.2 How to Use
-
-**7 Other Notes**
-
-
-
-
 **1 Introduction**
 
 Game incremental Game adalah sebuah game TapTap dimana player diharuskan untuk mengklik/Tap koin untuk mendapatkan score.
