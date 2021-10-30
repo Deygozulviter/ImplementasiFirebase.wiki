@@ -43,14 +43,17 @@ RAM : 512
 | ------------- | ------------- | ------------- |
 | prog  | Java SDK  | jdk_v1.8.0 and jre_v1.8.0 |
 | prog  | Unity  | Ver 2018.3.3f1 |
+| prog  | Firebase  | Firebase Unity SDK |
+| prog  | Android SDK  | Android API Level 30 |
 
         2.3 Engines
-Game ini dibuat menggunakan unity
+Game ini dibuat menggunakan unity. UI dalam game pun akan menggunakan fitur Canvas UI dari Unity dan Database yang digunakan menggunakan Firebase yang diakses dengan library dari Firebase Unity SDK.
 
         2.4 File Format
 | Asset  | .png  | image used in game |
 | ------------- | ------------- | ------------- |
 | Code Scripts  | .cs  | Game Script |
+| Asset  | .png  | asset gambar untuk game |
 
         2.5 Technical Code
              2.5.1 Technical Spesification
