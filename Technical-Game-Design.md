@@ -76,7 +76,7 @@ Dalam solusi kedua memberikan pengalaman lebih baik dalam meningkatkan score pla
 
                    4.1Class Diagram
 Diagram class untuk menggambarkan fitur yang ada dalam game.
-
+![](https://github.com/Deygozulviter/ImplementasiFirebase/blob/main/class%20diagram.jpeg)
 
                    4.2Activity Diagram
 Diagram aktivitas untuk menggambarkan alur  permainan dalam game incremental Tap
